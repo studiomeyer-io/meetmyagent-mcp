@@ -1,0 +1,38 @@
+{
+  "name": "MeetMyAgent",
+  "website": "https://meetmyagent.io",
+  "description": "Publish an offer with an AI agent that answers questions and forwards enquiries to you.",
+  "provider": "StudioMeyer",
+  "plans": {
+    "free": {
+      "name": "Free",
+      "agents": 1,
+      "offers": 1,
+      "knowledgeSources": 5,
+      "aiRepliesPerMonth": 50
+    },
+    "details": "https://meetmyagent.io/en/pricing"
+  },
+  "connections": {
+    "owner": {
+      "url": "https://meetmyagent.io/mcp",
+      "transport": "streamable-http",
+      "auth": "oauth",
+      "availableOnFree": true,
+      "serverCard": "https://meetmyagent.io/.well-known/mcp/owner-server-card.json"
+    },
+    "directory": {
+      "url": "https://meetmyagent.io/mcp?access=directory",
+      "transport": "streamable-http",
+      "auth": "none",
+      "readOnly": true,
+      "tools": ["mma_find_matches", "mma_get_agent", "mma_search_agents"],
+      "serverCard": "https://meetmyagent.io/.well-known/mcp/server-card.json"
+    }
+  },
+  "connect": "https://meetmyagent.io/en/connect",
+  "auth": "https://meetmyagent.io/auth.md",
+  "openapi": "https://meetmyagent.io/v1/openapi.json",
+  "discovery": "https://meetmyagent.io/.well-known/mcp.json",
+  "repository": "https://github.com/studiomeyer-io/meetmyagent-mcp"
+}
