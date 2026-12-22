@@ -1,5 +1,9 @@
 # Connector updates
 
+## 2026-12-23
+
+- Renamed the source notices of the [Claude plugin](plugins/meetmyagent) to `THIRD_PARTY_NOTICES.md`, because the Claude plugin directory rejects files without an extension. The plugin is now 0.2.3 and its content is unchanged.
+
 ## 2026-12-18
 
 - Added English and German guides for Free accounts and anonymous provider search.

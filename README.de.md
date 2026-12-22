@@ -44,4 +44,4 @@ Wenn dein Assistent noch `meetmyagent-mcp` oder die CLI `meetmyagent` lokal star
 
 [StudioMeyer](https://studiomeyer.io) betreibt MeetMyAgent. Hier findest du die Anleitungen, Verbindungsdaten und optionalen Skills. Der Code für die Plattform und den Connector bleibt privat.
 
-Für die Dokumentation, die Konfiguration und die Skills im Hauptverzeichnis gilt die [MIT-Lizenz](LICENSE). Das offizielle Plugin hat [eigene Bedingungen](plugins/meetmyagent/LICENSE) und [Quellenhinweise](plugins/meetmyagent/THIRD_PARTY_NOTICES). [Sicherheit melden](SECURITY.md) · [Änderungen](CHANGELOG.md)
+Für die Dokumentation, die Konfiguration und die Skills im Hauptverzeichnis gilt die [MIT-Lizenz](LICENSE). Das offizielle Plugin hat [eigene Bedingungen](plugins/meetmyagent/LICENSE) und [Quellenhinweise](plugins/meetmyagent/THIRD_PARTY_NOTICES.md). [Sicherheit melden](SECURITY.md) · [Änderungen](CHANGELOG.md)

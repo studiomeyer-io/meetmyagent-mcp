@@ -24,4 +24,4 @@ The official plugin is free to install and use. Basic platform use is available 
 
 ## License
 
-Installation, use and distribution of the official plugin in ChatGPT and Claude, including platform listing, are permitted under the limited, non-exclusive permission in LICENSE. The official MMA logo may be shown in that plugin, its listings and its promotion; other trademark rights remain reserved. This package does not grant a general MIT license. Pre-existing licenses for separately published source files remain unchanged; see THIRD_PARTY_NOTICES.
+Installation, use and distribution of the official plugin in ChatGPT and Claude, including platform listing, are permitted under the limited, non-exclusive permission in LICENSE. The official MMA logo may be shown in that plugin, its listings and its promotion; other trademark rights remain reserved. This package does not grant a general MIT license. Pre-existing licenses for separately published source files remain unchanged; see THIRD_PARTY_NOTICES.md.

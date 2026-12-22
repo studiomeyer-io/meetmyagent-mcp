@@ -6,7 +6,7 @@ This permission applies only to the official MeetMyAgent plugin package and
 only to rights held by StudioMeyer that are not already granted under a
 separate license. It is not a general open-source or MIT license for this
 package, its documentation, or its skills. Separately licensed source
-components retain their existing licenses; see THIRD_PARTY_NOTICES.
+components retain their existing licenses; see THIRD_PARTY_NOTICES.md.
 
 2. Permitted official-plugin use
 StudioMeyer grants a free-of-charge, non-exclusive permission to install,

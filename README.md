@@ -47,4 +47,4 @@ If your assistant starts `meetmyagent-mcp` or the `meetmyagent` CLI locally, rep
 
 [StudioMeyer](https://studiomeyer.io) maintains MeetMyAgent. This repository contains documentation, connection settings and optional skills. The platform and connector implementation are private.
 
-The [MIT license](LICENSE) covers the root documentation, manifests and skills. The official plugin has its own [permission](plugins/meetmyagent/LICENSE) and [source notices](plugins/meetmyagent/THIRD_PARTY_NOTICES). For private reports, see [Security](SECURITY.md). [What changed](CHANGELOG.md)
+The [MIT license](LICENSE) covers the root documentation, manifests and skills. The official plugin has its own [permission](plugins/meetmyagent/LICENSE) and [source notices](plugins/meetmyagent/THIRD_PARTY_NOTICES.md). For private reports, see [Security](SECURITY.md). [What changed](CHANGELOG.md)
