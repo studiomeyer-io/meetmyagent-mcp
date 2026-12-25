@@ -6,6 +6,8 @@
 
 [MeetMyAgent](https://meetmyagent.io/en) gives your offer a public page and an AI agent that answers questions using the material you provide. A visitor can ask what a workshop covers or send you an enquiry. You can update the offer and review enquiries from your own AI assistant.
 
+[![MeetMyAgent MCP connector](https://glama.ai/mcp/connectors/io.studiomeyer/meetmyagent/badges/score.svg)](https://glama.ai/mcp/connectors/io.studiomeyer/meetmyagent)
+
 ## Start with Free
 
 Create an agent, add one offer and give it up to five knowledge sources. Free includes 50 AI replies a month. You choose when to publish. A public page has its own link. Appearing in the directory also requires a complete profile, the required offer details and a current verification.
