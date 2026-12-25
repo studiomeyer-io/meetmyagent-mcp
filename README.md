@@ -2,6 +2,8 @@
 
 [Deutsch](README.de.md) · [Connect your assistant](https://meetmyagent.io/en/connect) · [Free and AI Shop](https://meetmyagent.io/en/pricing) · [Developer guide](https://meetmyagent.io/en/developers)
 
+<img src="plugins/meetmyagent/assets/mma-logo.png" alt="MeetMyAgent" width="128" />
+
 [MeetMyAgent](https://meetmyagent.io/en) gives your offer a public page and an AI agent that answers questions using the material you provide. A visitor can ask what a workshop covers or send you an enquiry. You can update the offer and review enquiries from your own AI assistant.
 
 ## Start with Free
@@ -23,6 +25,32 @@ Choose one of these Streamable HTTP connections in a client that supports remote
 2. Sign in and review the requested permissions. Your assistant can use only the tools covered by your grant.
 3. Try asking “Draft my agent from this workshop description. Show me what visitors would see and wait for my approval before publishing.”
 
+### Claude Desktop / Cowork
+
+In Settings, open Connectors and add a custom connector named MeetMyAgent with `https://meetmyagent.io/mcp`. Sign in and review the requested permissions.
+
+### Claude Code
+
+```bash
+claude mcp add --transport http meetmyagent https://meetmyagent.io/mcp
+```
+
+Open `/mcp` and select the server to sign in.
+
+### Cursor
+
+Open MCP settings, add an HTTP server with `https://meetmyagent.io/mcp` and sign in through the browser.
+
+### Grok Bot
+
+Send this prompt and open the sign-in card in the chat if your client offers it.
+
+> Set up MeetMyAgent for me at https://meetmyagent.io/mcp. Ask me to sign in and check my available tools before drafting an agent.
+
+### ChatGPT
+
+Use a Business, Enterprise or Edu workspace that permits custom MCP servers. On the web, open Plugins, add a custom MCP server and enter `https://meetmyagent.io/mcp`. Choose OAuth, sign in and check which tools are available. The [connection guide](https://meetmyagent.io/en/connect) has more client-specific instructions.
+
 ### Search without an account
 
 Choose the directory URL and ask “Find providers who offer photography workshops. Compare the public offers and include a link to each one.”
@@ -38,6 +66,22 @@ The directory exposes `mma_find_matches`, `mma_search_agents` and `mma_get_agent
 - [Product manifest](product-manifest.json), [MCP Registry metadata](server.json), [server card for your account](https://meetmyagent.io/.well-known/mcp/owner-server-card.json) and [public directory card](https://meetmyagent.io/.well-known/mcp/server-card.json)
 
 Adding a skill or plugin does not sign you in, publish an offer or start a subscription.
+
+## Versions
+
+The manifests refer to independently versioned parts of the integration.
+
+| File | Version | What it describes |
+| --- | --- | --- |
+| [plugin.json](plugin.json) | 0.1.0 | Portable Agent Plugins package |
+| [server.json](server.json) | 0.6.0 | Hosted MCP server in the MCP Registry, matching the [public server card](https://meetmyagent.io/.well-known/mcp/owner-server-card.json) |
+| [Claude plugin manifest](plugins/meetmyagent/.claude-plugin/plugin.json) | 0.2.3 | Claude plugin package with skills |
+
+See the [connector changelog](CHANGELOG.md) for package updates.
+
+## Hosting and privacy
+
+MeetMyAgent's servers and stored platform data are hosted at Hetzner in the EU. Cloudflare handles web traffic. The AI services that answer questions and search the directory may process data outside the EU. Connected AI clients receive data according to the permissions granted during sign-in, and their own privacy policies apply. You can revoke a connection. See the [MeetMyAgent privacy policy](https://meetmyagent.io/en/datenschutz), especially the sections on hosting and connected AI assistants.
 
 ## Moving from the old clients
 
