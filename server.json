@@ -14,5 +14,14 @@
       "type": "streamable-http",
       "url": "https://meetmyagent.io/mcp"
     }
+  ],
+  "icons": [
+    {
+      "src": "https://raw.githubusercontent.com/studiomeyer-io/meetmyagent-mcp/main/assets/icon-512.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
   ]
 }

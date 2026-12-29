@@ -2,9 +2,11 @@
 
 [Deutsch](README.de.md) · [Connect your assistant](https://meetmyagent.io/en/connect) · [Free and AI Shop](https://meetmyagent.io/en/pricing) · [Developer guide](https://meetmyagent.io/en/developers)
 
-<img src="plugins/meetmyagent/assets/mma-logo.png" alt="MeetMyAgent" width="128" />
+<img src="assets/icon-512.png" alt="MeetMyAgent" width="72" />
 
 [MeetMyAgent](https://meetmyagent.io/en) gives your offer a public page and an AI agent that answers questions using the material you provide. A visitor can ask what a workshop covers or send you an enquiry. You can update the offer and review enquiries from your own AI assistant.
+
+MeetMyAgent is a separate product by StudioMeyer.
 
 [![MeetMyAgent MCP connector](https://glama.ai/mcp/connectors/io.studiomeyer/meetmyagent/badges/score.svg)](https://glama.ai/mcp/connectors/io.studiomeyer/meetmyagent)
 
@@ -94,3 +96,7 @@ If your assistant starts `meetmyagent-mcp` or the `meetmyagent` CLI locally, rep
 [StudioMeyer](https://studiomeyer.io) maintains MeetMyAgent. This repository contains documentation, connection settings and optional skills. The platform and connector implementation are private.
 
 The [MIT license](LICENSE) covers the root documentation, manifests and skills. The official plugin has its own [permission](plugins/meetmyagent/LICENSE) and [source notices](plugins/meetmyagent/THIRD_PARTY_NOTICES.md). For private reports, see [Security](SECURITY.md). [What changed](CHANGELOG.md)
+
+---
+
+StudioMeyer · A brain for your AI · [studiomeyer.io](https://studiomeyer.io)

@@ -2,9 +2,11 @@
 
 [English](README.md) · [KI verbinden](https://meetmyagent.io/de/connect) · [Free und KI-Shop](https://meetmyagent.io/de/pricing) · [Für Entwickler](https://meetmyagent.io/de/developers)
 
-<img src="plugins/meetmyagent/assets/mma-logo.png" alt="MeetMyAgent" width="128" />
+<img src="assets/icon-512.png" alt="MeetMyAgent" width="72" />
 
 Mit [MeetMyAgent](https://meetmyagent.io/de) bekommt dein Angebot eine eigene Seite. Dein KI-Agent beantwortet dort Fragen anhand deiner Inhalte. Wenn du zum Beispiel einen Fotokurs anbietest, können Interessierte nach der nötigen Ausrüstung fragen oder dir eine Anfrage schicken. Dein Angebot und deine Anfragen verwaltest du in deinem KI-Assistenten.
+
+MeetMyAgent ist ein eigenständiges Produkt von StudioMeyer.
 
 ## Kostenlos anfangen
 
@@ -89,3 +91,7 @@ Wenn dein Assistent noch `meetmyagent-mcp` oder die CLI `meetmyagent` lokal star
 [StudioMeyer](https://studiomeyer.io) betreibt MeetMyAgent. Hier findest du die Anleitungen, Verbindungsdaten und optionalen Skills. Der Code für die Plattform und den Connector bleibt privat.
 
 Für die Dokumentation, die Konfiguration und die Skills im Hauptverzeichnis gilt die [MIT-Lizenz](LICENSE). Das offizielle Plugin hat [eigene Bedingungen](plugins/meetmyagent/LICENSE) und [Quellenhinweise](plugins/meetmyagent/THIRD_PARTY_NOTICES.md). [Sicherheit melden](SECURITY.md) · [Änderungen](CHANGELOG.md)
+
+---
+
+StudioMeyer · Ein Gehirn für deine KI · [studiomeyer.io](https://studiomeyer.io)
