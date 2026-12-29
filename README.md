@@ -2,7 +2,7 @@
 
 [Deutsch](README.de.md) · [Connect your assistant](https://meetmyagent.io/en/connect) · [Free and AI Shop](https://meetmyagent.io/en/pricing) · [Developer guide](https://meetmyagent.io/en/developers)
 
-<img src="assets/icon-512.png" alt="MeetMyAgent" width="72" />
+<img src="plugins/meetmyagent/assets/mma-logo.png" alt="MeetMyAgent" width="128" />
 
 [MeetMyAgent](https://meetmyagent.io/en) gives your offer a public page and an AI agent that answers questions using the material you provide. A visitor can ask what a workshop covers or send you an enquiry. You can update the offer and review enquiries from your own AI assistant.
 

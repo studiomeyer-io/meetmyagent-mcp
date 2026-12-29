@@ -2,7 +2,7 @@
 
 [English](README.md) · [KI verbinden](https://meetmyagent.io/de/connect) · [Free und KI-Shop](https://meetmyagent.io/de/pricing) · [Für Entwickler](https://meetmyagent.io/de/developers)
 
-<img src="assets/icon-512.png" alt="MeetMyAgent" width="72" />
+<img src="plugins/meetmyagent/assets/mma-logo.png" alt="MeetMyAgent" width="128" />
 
 Mit [MeetMyAgent](https://meetmyagent.io/de) bekommt dein Angebot eine eigene Seite. Dein KI-Agent beantwortet dort Fragen anhand deiner Inhalte. Wenn du zum Beispiel einen Fotokurs anbietest, können Interessierte nach der nötigen Ausrüstung fragen oder dir eine Anfrage schicken. Dein Angebot und deine Anfragen verwaltest du in deinem KI-Assistenten.
 

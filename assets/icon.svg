@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="MeetMyAgent">
-  <title>MeetMyAgent</title>
-  <rect width="512" height="512" rx="114" fill="#22d3ee"/>
-  <path d="M116 146C116 119.5 137.5 98 164 98H348C374.5 98 396 119.5 396 146V298C396 324.5 374.5 346 348 346H228L148 412C136.5 421.5 119 413.3 119 398.4V346H164C137.5 346 116 324.5 116 298V146Z" fill="#0a0a0a"/>
-  <circle cx="256" cy="222" r="56" fill="#22d3ee"/>
-  <circle cx="256" cy="222" r="24" fill="#0a0a0a"/>
-  <circle cx="176" cy="222" r="14" fill="#22d3ee"/>
-  <circle cx="336" cy="222" r="14" fill="#22d3ee"/>
-</svg>

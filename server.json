@@ -17,10 +17,10 @@
   ],
   "icons": [
     {
-      "src": "https://raw.githubusercontent.com/studiomeyer-io/meetmyagent-mcp/main/assets/icon-512.png",
+      "src": "https://raw.githubusercontent.com/studiomeyer-io/meetmyagent-mcp/main/plugins/meetmyagent/assets/mma-logo.png",
       "mimeType": "image/png",
       "sizes": [
-        "512x512"
+        "1080x1080"
       ]
     }
   ]
