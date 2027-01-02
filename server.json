@@ -2,13 +2,13 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.studiomeyer/meetmyagent",
   "title": "MeetMyAgent",
-  "description": "Set up an AI agent on Free. Manage offers and enquiries via OAuth or search public providers.",
+  "description": "Get found by more customers: your own Agent Card with an AI agent that presents your offers",
+  "version": "0.7.0",
   "repository": {
     "url": "https://github.com/studiomeyer-io/meetmyagent-mcp",
     "source": "github"
   },
   "websiteUrl": "https://meetmyagent.io/en/connect",
-  "version": "0.6.0",
   "remotes": [
     {
       "type": "streamable-http",

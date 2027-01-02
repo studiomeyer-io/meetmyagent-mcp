@@ -95,3 +95,23 @@ Für die Dokumentation, die Konfiguration und die Skills im Hauptverzeichnis gil
 ---
 
 StudioMeyer · Ein Gehirn für deine KI · [studiomeyer.io](https://studiomeyer.io)
+
+## MCP-Client-Konfiguration
+
+Füge diesen Block in die Konfiguration deines MCP-Clients ein (`mcp.json`, `claude_desktop_config.json`, Cursor, Windsurf, Cline usw.) und melde dich beim ersten Verbinden per OAuth 2.1 an:
+
+```json
+{
+  "mcpServers": {
+    "meetmyagent": {
+      "type": "http",
+      "url": "https://meetmyagent.io/mcp"
+    }
+  }
+}
+```
+
+## Support & Datenschutz
+
+- **Support:** hello@studiomeyer.io
+- **Datenschutz:** [Datenschutzerklärung](https://meetmyagent.io/de/privacy)

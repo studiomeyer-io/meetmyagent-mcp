@@ -100,3 +100,23 @@ The [MIT license](LICENSE) covers the root documentation, manifests and skills. 
 ---
 
 StudioMeyer · A brain for your AI · [studiomeyer.io](https://studiomeyer.io)
+
+## MCP Client Configuration
+
+Add this block to your MCP client configuration (`mcp.json`, `claude_desktop_config.json`, Cursor, Windsurf, Cline, etc.) and complete OAuth 2.1 sign-in on first connect:
+
+```json
+{
+  "mcpServers": {
+    "meetmyagent": {
+      "type": "http",
+      "url": "https://meetmyagent.io/mcp"
+    }
+  }
+}
+```
+
+## Support & Privacy
+
+- **Support:** hello@studiomeyer.io
+- **Privacy Policy:** [Privacy Policy](https://meetmyagent.io/en/privacy)
